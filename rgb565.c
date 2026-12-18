@@ -88,7 +88,7 @@ void canvas_fill_rect(Canvas *c, uint16_t x, uint16_t y, uint16_t w, uint16_t h,
 
     size_t end_x = (size_t)x + w;
     size_t end_y = (size_t)y + h;
-    if (end_x > c->width)  end_x = c->width;   /* clip */
+    if (end_x > c->width)  end_x = c->width;
     if (end_y > c->height) end_y = c->height;
 
     for (size_t i = y; i < end_y; i++) {
